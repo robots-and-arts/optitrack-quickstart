@@ -10,18 +10,29 @@ It is intended to help first-time users **set up the system, open the correct pr
 
 ---
 
-## Official SRC Motion Capture Resources
+## Official Documentation & Tutorials (Recommended)
 
-Before using the system, it is strongly recommended to review the official SRC documentation:
+Before operating the system, users are **strongly encouraged** to review the official OptiTrack and SRC documentation below.
 
-- **SRC MoCap Instructions:**  
-  👉 https://github.com/robots-and-arts/optitrack-onboarding
+### OptiTrack (Official)
+
+- **Motive Quick Start & Tutorial Videos**
+Comprehensive walkthroughs covering Motive UI, calibration, skeleton setup, and streaming.
+👉 https://docs.optitrack.com/quick-start-guides/quick-start-guide-tutorial-videos
+
+### Stanford Robotics Center (SRC)
+
+- **SRC OptiTrack Onboarding & Policies**
+👉 https://github.com/robots-and-arts/optitrack-onboarding
 
 These resources cover:
 - Studio access policies and user authorization
-- System configuration and licensing (Motive Unlimited in the Dance Studio)
-- Network and streaming setup (NatNet, ROS2 VRPN)
+- System configuration and licensing (Motive Unlimited – Dance Studio)
+- Network and streaming setup (NatNet, ROS2, VRPN)
 - Calibration and data management best practices
+
+
+---
 
 ## What This Guide Covers
 
